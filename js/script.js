@@ -1,7 +1,7 @@
 // chave no localStorage
 const STORAGE_KEY = "revisoesPMMG_v3";
 // intervalos em dias
-const INTERVALS = [7, 14, 20, 30];
+const INTERVALS = [7, 15, 30, 45, 60, 75, 90, 105, 120, 135];
 
 document.addEventListener("DOMContentLoaded", () => {
   const disciplinaSelect = document.getElementById("disciplinaSelect");
@@ -189,3 +189,4 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 });
+
